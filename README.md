@@ -2,7 +2,6 @@
 
 생산·품질관리 지원
 
-숫자가 좋을수록 먼저 의심하는 품질관리 지원자입니다.
 
 - [온라인 이력서](https://parkjongwoo0831.github.io/resume/)
 - [resume](https://github.com/parkjongwoo0831/resume): 설비 예지보전·이상진단 프로젝트 기술서
