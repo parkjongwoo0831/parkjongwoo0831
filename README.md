@@ -1,77 +1,33 @@
-<div align="center">
+# 박종우
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6623,100:2e8b57&height=180&section=header&text=Jongwoo%20Park&fontColor=ffffff&fontSize=48&fontAlignY=35&desc=%E2%9A%BD%20Manufacturing%20Data%20Analyst%20%7C%20No.%2010&descAlignY=58&descSize=18" width="100%"/>
+생산·품질관리 지원
 
-### 박종우 | 𝑱𝒐𝒏𝒈𝒘𝒐𝒐 𝑷𝒂𝒓𝒌
+숫자가 좋을수록 먼저 의심하는 품질관리 지원자입니다.
 
-*"데이터로 공정의 흐름을 읽고, 결함이 골문에 닿기 전에 막는다."*
+- 온라인 이력서: https://parkjongwoo0831.github.io/resume/
 
-</div>
+## 저장소
 
----
+| 저장소 | 내용 |
+|---|---|
+| [resume](https://github.com/parkjongwoo0831/resume) | 온라인 이력서. 설비 예지보전, 설비 이상진단 프로젝트 기술서를 담았습니다. 합성·공개 데이터로 했고 비용 금액은 가정입니다. |
+| [milling_fault_detection](https://github.com/parkjongwoo0831/milling_fault_detection) | 밀링 설비 센서 데이터(mill.mat)를 읽고 살펴본 Jupyter 노트북과 보고서(PDF). |
+| [Semiconductor_Defect_Prediction_Process_Monitoring](https://github.com/parkjongwoo0831/Semiconductor_Defect_Prediction_Process_Monitoring) | 반도체 공정 데이터(UCI SECOM) 파일. 분석 코드는 아직 올리지 않았습니다. |
+| [smart_manufacturing_bootcamp](https://github.com/parkjongwoo0831/smart_manufacturing_bootcamp) | 스마트제조 전문인력 육성사업 교육 과정 정리. |
+| [posco_bootcamp_2](https://github.com/parkjongwoo0831/posco_bootcamp_2) | 포스코 K-뉴딜 아카데미 실습 코드. Numpy, Matplotlib, Seaborn으로 센서·제조 데이터를 다룬 Python 파일. |
+| [Google_data_analytics_certificate](https://github.com/parkjongwoo0831/Google_data_analytics_certificate) | Google Data Analytics 수료 과정의 캡스톤 코드(capstone.py). |
 
-## 🪪 Player Profile
+## 교육·자격
 
-| | |
-|:--|:--|
-| **Name** | 박종우 (Jongwoo Park) |
-| **Position** | Manufacturing Data Analyst |
-| **Preferred Foot** | Python 🐍 |
-| **Play Style** | 공정 데이터 빌드업 → 이상 징후 탐지 → 품질 개선 마무리 |
+| 구분 | 내용 | 상태 |
+|---|---|---|
+| 교육 | 스마트제조 전문인력 육성사업 기술Track | 수료(82시간) |
+| 교육 | Google Data Analytics | 수료 |
+| 교육 | 포스코 K-뉴딜 아카데미, 설비 고장을 예측하는 AI 데이터 분석 | 진행 중 |
+| 자격 | ADsP(데이터분석 준전문가) | 취득 |
+| 자격 | SQLD | 취득 예정 |
+| 자격 | 품질경영기사 | 취득 예정 |
 
----
+## 기술
 
-## 🏟️ Formation — 𝑭𝒊𝒆𝒍𝒅𝒔 𝒐𝒇 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕
-
-```text
-                 [ Quality Analytics & Defect Detection ]
-                                  ST
-
-   [ Predictive Maintenance ]              [ Process Monitoring ]
-              LW                                     RW
-
-                 [ Manufacturing Data Analytics ]
-                                  CM
-```
-
-- ⚽ **Manufacturing Data Analytics** — 경기를 조율하는 중원. 공정 데이터 전반을 읽고 흐름을 만든다
-- ⚽ **Predictive Maintenance & Process Monitoring** — 측면 돌파. 설비 고장을 미리 읽고 공정 이상을 실시간으로 잡는다
-- ⚽ **Quality Analytics & Defect Detection** — 최전방 스트라이커. 결함을 찾아내 품질로 마무리한다
-
----
-
-## 📋 Match Record — Projects
-
-| Match | Result |
-|:--|:--|
-| 🔬 [Semiconductor Defect Prediction & Process Monitoring](https://github.com/parkjongwoo0831/Semiconductor_Defect_Prediction_Process_Monitoring) | 반도체 공정 결함 예측 · 공정 모니터링 |
-| ⚙️ [Milling Fault Detection](https://github.com/parkjongwoo0831/milling_fault_detection) | 밀링 설비 고장 탐지 |
-
----
-
-## 🏋️ Training Camp
-
-| Camp | Program |
-|:--|:--|
-| 🏭 [2026 스마트제조전문인력 육성사업](https://github.com/parkjongwoo0831/smart_manufacturing_bootcamp) | 스마트팩토리 & DX · PLC 설비 제어 · 제조 공정 데이터 분석 · MES |
-| 🔥 [POSCO Bootcamp](https://github.com/parkjongwoo0831/posco_bootcamp_2) | 실전 프로젝트 훈련 |
-| 📊 [Google Data Analytics Certificate](https://github.com/parkjongwoo0831/Google_data_analytics_certificate) | 데이터 분석 기초 체력 |
-
----
-
-## 🎒 Kit Bag — Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
-
----
-
-<div align="center">
-
-**⚽ Next Match: 다음 프로젝트에서 만나요**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e8b57,100:0b6623&height=100&section=footer" width="100%"/>
-
-</div>
+Python, Jupyter Notebook. 저장소에서 실제로 쓴 것만 적었습니다.
