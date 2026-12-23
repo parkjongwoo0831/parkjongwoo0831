@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/factory-line-mobile.svg">
-  <img src="assets/factory-line.svg" width="100%" alt="톱니 지붕 공장 그림. 간판에 박종우라고 적혀 있고, 지붕선이 부품 81개의 전체 길이를 찍은 관리도로 이어진다. 1번과 64~66번이 관리하한 232.41 mm 아래로 벗어나 빨간 점으로 표시되어 있다.">
+  <img src="assets/factory-line.svg" width="100%" alt="들꽃 핀 언덕에 선 톱니 지붕 벽돌 공장을 손그림처럼 그린 풍경. 간판에 박종우라고 적혀 있다. 처마에서 이어진 줄이 전깃줄 사이를 지나며 부품 81개의 전체 길이를 찍은 관리도가 되고, 관리하한 232.41 mm 아래로 벗어난 1번과 64~66번은 붉은 양귀비로 표시되어 있다.">
 </picture>
 
 # 공정 품질관리 직무를 준비하는 박종우입니다
@@ -16,7 +16,7 @@
 
 전체 길이(규격 222 +15/−5 mm)는 **Cp 4.74인데 Ppk는 0.76**입니다. 산포는 좁지만 평균이 상한 쪽으로 치우쳤습니다.
 
-<img src="assets/spec-position.svg" width="560" alt="규격 하한 217, 중앙 227, 상한 237 mm 위에 부품 81개를 점으로 쌓은 그림. 평균 234.52 mm는 중앙보다 7.5 mm 크고, 점이 모두 상한 쪽에 몰려 있다.">
+<img src="assets/spec-position.svg" width="560" alt="들판에 놓인 나무판 위에 부품 81개를 점으로 쌓은 그림. 판에는 규격 하한 217, 중앙 227, 상한 237 mm가 적혀 있다. 평균 234.52 mm는 중앙보다 7.5 mm 크고, 점이 모두 상한 쪽에 몰려 있다.">
 
 ### [밀링 공구 마모 예측](https://github.com/parkjongwoo0831/smart_manufacturing_bootcamp/tree/main/project_milling_fault_detection)
 
