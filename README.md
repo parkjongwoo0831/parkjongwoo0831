@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/factory-line-mobile.svg">
-  <img src="assets/factory-line.svg" width="100%" alt="들꽃 핀 언덕에 선 톱니 지붕 벽돌 공장을 손그림처럼 그린 풍경. 간판에 박종우라고 적혀 있다. 처마에서 이어진 줄이 전깃줄 사이를 지나며 부품 81개의 전체 길이를 찍은 관리도가 되고, 관리하한 232.41 mm 아래로 벗어난 1번과 64~66번은 붉은 양귀비로 표시되어 있다.">
+  <img src="assets/factory-line.svg" width="100%" alt="들꽃 핀 언덕에 선 톱니 지붕 벽돌 공장을 손그림처럼 그린 풍경. 간판에 QUALITY CONTROL이라고 적혀 있다. 굴뚝에서 연기가 오르고, 공장에서 나온 금속 부품이 컨베이어를 따라 지나간다. 하늘에는 뭉게구름이 떠 있고 새 몇 마리가 난다.">
 </picture>
 
-# 공정 품질관리 직무를 준비하는 박종우입니다
+# 박종우
 
-공정이 언제, 어느 쪽으로 벗어났는지 데이터로 찾는 일에 관심이 있습니다.<br>
+공정 품질관리 직무를 준비하고 있습니다. 공정이 언제, 어느 쪽으로 벗어났는지 데이터로 찾는 일에 관심이 있습니다.<br>
 아래는 로트를 역추적하듯 완성품에서 원자재 순서로, 출하부터 입고까지 거꾸로 적었습니다.
 
 ## 출하: 프로젝트
@@ -44,4 +44,4 @@
 
 ---
 
-<sub>그림 데이터: Tachtatzis 외(2019), <a href="https://doi.org/10.5281/zenodo.3405265">Sensor data set, radial forging at AFRC testbed v2</a>, Zenodo, CC BY 4.0. 전체 길이(Top1) 실측값 81개를 부품 번호 순서로 그렸고, 분포 그림은 0.25 mm 간격으로 묶어 쌓았습니다. 관리한계는 평균 ± 2.660 × 평균 이동범위이며, 측정 간격이 12시간을 넘는 이동범위 4개는 뺐습니다.</sub>
+<sub>그림 데이터: Tachtatzis 외(2019), <a href="https://doi.org/10.5281/zenodo.3405265">Sensor data set, radial forging at AFRC testbed v2</a>, Zenodo, CC BY 4.0. 전체 길이(Top1) 실측값 81개를 0.25 mm 간격으로 묶어 쌓았습니다.</sub>
